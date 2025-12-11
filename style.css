@@ -1,0 +1,48 @@
+.flex-box1{
+    display: flex;
+    width: 800px;
+    /*варианты расположения контейнеров
+    row - слева направо (по умолчанию)
+    row-reverse - справа налево
+    column - сверху вниз
+    colimn-reverse - снизу вверх*/
+    /*flex-direction: row;
+    flex-wrap: wrap;*/
+    /*сокращенная запись обоих команд
+    flex-direction и flex-wrap*/
+    flex-flow: row wrap;
+    /*пространство между контейнерами*/
+    gap: 10px;
+    border: 2px solid black;
+    /*по оси X выравнивание - варианты : 
+    flex-start  flex-end   center   space-between   space-around*/
+    justify-content: space-around;
+    /*по оси Y выравнивание - варианты:
+    stretch   flex-start   flex-end   baseline   center*/
+    align-items: center;
+}
+.flex-box1-element{
+    width: 200px;
+    height: 200px;
+    border: 2px solid gray;
+}
+.flex-p{
+    text-align: center;
+}
+.blue{
+    width: 250px;
+    height: 250px;
+    background-color: skyblue;
+    /*-1 перемещается в начало строки
+    1 - перемещается в конец строки*/
+    order: 1;
+}
+.red{
+    width: 250px;
+    height: 250px;
+    background-color: crimson;  
+}
+.start{
+    /*выравнивание елемента вдоль оси Y*/
+    align-self: flex-start;
+}
